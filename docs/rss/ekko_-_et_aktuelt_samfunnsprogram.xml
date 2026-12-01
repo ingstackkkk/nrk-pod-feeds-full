@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 93 siste fra Ekko</title>
+    <title>De 94 siste fra Ekko</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 93 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 94 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:17:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:32:50 +0000</lastBuildDate>
     <pubDate>Tue, 04 Aug 2026 06:00:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg" />
+    <item>
+      <title>Kvardagsliv til lyden av bomber</title>
+      <description>Kva gjer det med oss å leve i krig? Forfattar Erika Fatland har samla historiane til ukrainarane ramma av krigen der.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/ac05673b-4a53-449b-9d41-e47be6b27560_beb5cad6-c27a-4e5b-85fa-9e27b6b021f0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/ac05673b-4a53-449b-9d41-e47be6b27560_beb5cad6-c27a-4e5b-85fa-9e27b6b021f0_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>36:50</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/DBq9MaGVNsOG6PHKSq3BvQd-z_wrwEehSh4I9gEgB7sQ.jpg" />
+    </item>
     <item>
       <title>KI blir mattegeni</title>
       <description>Nå kan kunstig intelligens regne i så rasende fart at professorer ikke skjønner bæra. Blir mattefaget overflødig snart?</description>
