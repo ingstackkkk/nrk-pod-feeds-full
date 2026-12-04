@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 95 siste fra Ekko</title>
+    <title>De 96 siste fra Ekko</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 95 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 96 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:43:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:09:40 +0000</lastBuildDate>
     <pubDate>Tue, 04 Aug 2026 06:00:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg" />
+    <item>
+      <title>Trumps USA: Hei hå, nå er det pynt igjen!</title>
+      <description>Å pynte til jul i Det Hvite Hus er førstedamas jobb. Uansett hvor fint det blir, er det kjeft å få.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7091d5a9-8ecc-4148-ae31-a2fc761b66dc_202ac85d-5b1e-4dfd-b4ec-be7c84672e30_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7091d5a9-8ecc-4148-ae31-a2fc761b66dc_202ac85d-5b1e-4dfd-b4ec-be7c84672e30_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>55:04</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WZ4PR5XKf8eANcYImiWieQ24Q5OF8AYUd9bnBEYUEgGQ.jpg" />
+    </item>
     <item>
       <title>Nytt håp for bukspyttkjertelkreft</title>
       <description>Hundrevis av kreftleger reiste seg og klappet da de ble presentert for nye behandlingsmetoder mot bukspyttkjertelkreft. Piller og vaksine gir håp for en pasientgruppe med svært alvorlig sykdom.</description>
