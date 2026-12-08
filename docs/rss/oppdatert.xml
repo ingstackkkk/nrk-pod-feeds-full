@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 121 siste fra Oppdatert</title>
+    <title>De 122 siste fra Oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 121 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 122 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:08:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:27:27 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg" />
+    <item>
+      <title>Støres hodepine: Krisen som nesten felte ham</title>
+      <description>Det har vært dramatiske dager på Stortinget. Men hva skjedde i kulissene?</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/caf96861-717e-4a9b-bb44-623650a169b2_e769bca8-3972-45f2-bc75-41ea349b92a2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/caf96861-717e-4a9b-bb44-623650a169b2_e769bca8-3972-45f2-bc75-41ea349b92a2_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>15:26</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/O_1d1Q7OxAP1MjiybmljkwP6pwbLHoIdp3J6rl_NDOtg.jpg" />
+    </item>
     <item>
       <title>Avslørt: Skjønnhetsbransjens farlige skyggeside</title>
       <description>Journalistene brukte skjult kamera for å vise frem ulovlige forhold i Norge.</description>
