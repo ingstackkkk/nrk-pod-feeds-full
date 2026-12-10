@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 123 siste fra Oppdatert</title>
+    <title>De 124 siste fra Oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 123 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 124 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:53:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:34:40 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg" />
+    <item>
+      <title>Filmen «Naza»: Eit politisk jordskjelv i Israel</title>
+      <description>Filmskaparen har blitt truga på livet. Korfor er dokumentaren så omstridd?</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>20:31</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Rp1iAQoSnRpBuvl1bCjZNQ5opijGFakci4wnL0aG-Vgg.jpg" />
+    </item>
     <item>
       <title>Nytt verdskart: Har vi blitt «lurt» i 500 år?</title>
       <description>Slik kjempa Moky Makura fram det nye kartet.</description>
