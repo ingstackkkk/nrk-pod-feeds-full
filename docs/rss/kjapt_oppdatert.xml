@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 451 siste fra Kjapt oppdatert</title>
+    <title>De 452 siste fra Kjapt oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 451 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 452 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:20:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:55:51 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg" />
+    <item>
+      <title>Mann alvorlig skadd etter at kokende vann sto opp fra bakken</title>
+      <description>Og nå må Google betale milliardbot for KI-funksjon i søkemotoren.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/bc697319-0a56-4dca-8a45-1811f7fff002_47684db5-3537-48aa-8ae6-aa11fff20dcf_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/bc697319-0a56-4dca-8a45-1811f7fff002_47684db5-3537-48aa-8ae6-aa11fff20dcf_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>04:58</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/SFE9epzIafprybB5niVJVwLMM-bK4jHlSq4OmV9kQhHQ.jpg" />
+    </item>
     <item>
       <title>Ansatt i grensepolitiet tiltalt for drap på Alex Pretti</title>
       <description>Og Norge er fortsatt med i Oscar-løpet.</description>

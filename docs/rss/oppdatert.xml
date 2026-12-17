@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 128 siste fra Oppdatert</title>
+    <title>De 129 siste fra Oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 128 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 129 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:56:07 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg" />
+    <item>
+      <title>Havet sluker hjemlandet: Hvem tar ansvar?</title>
+      <description>Håpet var klimatoppmøtet. Men der ble det kaos. </description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/34c3efe3-22cd-4a7a-8109-10a6d71f92ac_3097ee51-a219-4000-bd4e-09dac41ba28a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/34c3efe3-22cd-4a7a-8109-10a6d71f92ac_3097ee51-a219-4000-bd4e-09dac41ba28a_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>17:32</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/F149mLZp3BWh8WooQse9aQYHeL8Vi4yUfbFFqEqzZT2g.jpg" />
+    </item>
     <item>
       <title>Storfilmen «Dune»: Kaoset som endra filmverda</title>
       <description>På 70-talet ville Alejandro Jodorowsky bli den første til å laga «Dune». Men så kollapsa alt.</description>
