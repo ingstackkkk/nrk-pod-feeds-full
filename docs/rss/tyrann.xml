@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 48 siste fra Tyrann</title>
+    <title>De 49 siste fra Tyrann</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 48 episodene fra podkasten Tyrann. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/tyrann for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 49 episodene fra podkasten Tyrann. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/tyrann for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:30:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:00:04 +0000</lastBuildDate>
     <pubDate>Sat, 27 Jun 2026 06:03:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg" />
+    <item>
+      <title>Leopold II (6:6)</title>
+      <description>Når Leopold strammer grepet, øker presset også på ham. Før Kongo går tapt prøver «Udyrenes konge» en siste gang å sikre ettermælet.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/685cda7b-9d99-4515-bea6-a67dbed2b8b2_f6409b47-7e3d-435a-bdcd-37f6a0a1b462_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/685cda7b-9d99-4515-bea6-a67dbed2b8b2_f6409b47-7e3d-435a-bdcd-37f6a0a1b462_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>45:00</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg" />
+    </item>
     <item>
       <title>Leopold II (5:6)</title>
       <description>Kongen insisterer på at alt går godt i Kongo, mens gummiarbeiderne hans tvinges til slavearbeid, eller bli lemlestet - eller drept.</description>

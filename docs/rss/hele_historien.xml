@@ -1,17 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 252 siste fra Hele historien</title>
+    <title>De 254 siste fra Hele historien</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 252 episodene fra podkasten Hele historien. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/hele_historien for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 254 episodene fra podkasten Hele historien. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/hele_historien for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:29:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:59:25 +0000</lastBuildDate>
     <pubDate>Sat, 25 Jul 2026 06:01:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg" />
+    <item>
+      <title>Undercover (2:2)</title>
+      <description>Elisabeth Aaslie får en ny venninne – Anna. Datteren Julia stusser litt, men har ingen anelse om Annas store hemmelighet.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/e80c62e5-b1ae-4ec2-9fe3-9f9770f8d382_c5efe3d1-499d-4fb8-b7fd-fb14daa04b64_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/e80c62e5-b1ae-4ec2-9fe3-9f9770f8d382_c5efe3d1-499d-4fb8-b7fd-fb14daa04b64_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>49:52</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:02:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg" />
+    </item>
+    <item>
+      <title>Barndom (1:2)</title>
+      <description>Julia har en urolig oppvekst. Når moren treffer en ny mann, blir Julia raskt glad i ham. Men en dag kommer en sjokkerende telefon. </description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/32d314c7-2dd2-493b-a43e-79eabf5383d3_0e50b8fd-c9c0-488b-bda6-cbb21ae8d3a4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/32d314c7-2dd2-493b-a43e-79eabf5383d3_0e50b8fd-c9c0-488b-bda6-cbb21ae8d3a4_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>39:33</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg" />
+    </item>
     <item>
       <title>Kommer i NRK Radio: Den drapsdømte sjubarnsmoren</title>
       <description>Når drapsalarmen går i Kristiansand, får Julia sjokk. Hun kan ikke fatte at moren hennes er den siktede. </description>
