@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 132 siste fra Oppdatert</title>
+    <title>De 133 siste fra Oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 132 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 133 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:29:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:26:09 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg" />
+    <item>
+      <title>Drapsgåte: Juleklassikerens mørke historie</title>
+      <description>Den ikoniske sangen kjent fra «Hjemme Alene» var egentlig ikke en julelåt.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/d71fe775-3f74-4d8e-a18e-263d69b9fe17_41979d2f-69ee-476a-814d-3d5bbaca6c10_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/d71fe775-3f74-4d8e-a18e-263d69b9fe17_41979d2f-69ee-476a-814d-3d5bbaca6c10_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>16:55</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pRQKcD9-45FOLAtMTy9zPAb8t-jPDA0F6bbOlsMhW_jg.jpg" />
+    </item>
     <item>
       <title>Historien om Anne-dukken: Slik ble vi livreddere</title>
       <description>Hjerte- og lungeredning (HLR) på en dukke er én ting. Silje opplevde det i virkeligheten.</description>

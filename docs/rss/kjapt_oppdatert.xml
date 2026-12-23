@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 455 siste fra Kjapt oppdatert</title>
+    <title>De 456 siste fra Kjapt oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 455 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 456 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:28:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:25:48 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg" />
+    <item>
+      <title>Slik blir juleværet</title>
+      <description>Og Donald Trump har møtt Israels nye statsminister. </description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/2bfef8c5-c0e9-452c-af26-c26dccda9053_573de775-c3ad-4c07-9539-b992502f8bf9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/2bfef8c5-c0e9-452c-af26-c26dccda9053_573de775-c3ad-4c07-9539-b992502f8bf9_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>06:20</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/XfZw8Bkp87t1ZCheGon3sQ_VzIlUFiHZtJHKyufHrVAA.jpg" />
+    </item>
     <item>
       <title>Kvinner mer redde for invasjon enn menn</title>
       <description>Og flere unge gir penger til veldedige formål.</description>
