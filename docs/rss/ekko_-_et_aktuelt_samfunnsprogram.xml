@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 106 siste fra Ekko</title>
+    <title>De 107 siste fra Ekko</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 106 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 107 episodene fra podkasten Ekko. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/ekko_-_et_aktuelt_samfunnsprogram for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:25:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:25:13 +0000</lastBuildDate>
     <pubDate>Tue, 04 Aug 2026 06:00:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg" />
+    <item>
+      <title>Året i Afrika</title>
+      <description>Vegard Tjørhom er Afrika-korrespondent med base i Nairobi. Vi ser tilbake på året, og blir kjent med mannen bak reportasjene.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7ad4c2ea-8d6f-47c9-b385-96cf766f7c8b_e8c70758-2d36-4b95-94c8-25f69b204b84_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/7ad4c2ea-8d6f-47c9-b385-96cf766f7c8b_e8c70758-2d36-4b95-94c8-25f69b204b84_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>28:16</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/X0Sk50jkyqRDokiwZ54d3ACPPnv_AirfAHaztPJD-14A.jpg" />
+    </item>
     <item>
       <title>EU vil forby sleipe salgstriks</title>
       <description>«Skynd deg! Akkurat nå ser 14 andre på denne genseren.»  Nå vil EU stramme inn reglene for hvilke knep markedsførerne bruker mot oss.
