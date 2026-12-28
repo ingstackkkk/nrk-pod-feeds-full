@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 133 siste fra Oppdatert</title>
+    <title>De 134 siste fra Oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 133 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 134 episodene fra podkasten Oppdatert. Opphavsrett på innhold eies av NRK og andre rettighetshavere. Se https://radio.nrk.no/podkast/oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:07:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:59:22 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg" />
+    <item>
+      <title>Studentdrapene i Idaho: Saken som rystet USA</title>
+      <description>Mens politiet jaktet på en gjerningsperson, utspilte det seg en helt annen jakt på sosiale medier.</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/fad1318f-f279-4845-811f-f688697b31c2_3b9853d2-475b-4734-b038-4070d11a4f3c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/fad1318f-f279-4845-811f-f688697b31c2_3b9853d2-475b-4734-b038-4070d11a4f3c_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>25:29</itunes:duration>
+      <pubDate>Mon, 28 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/nf1ZACHcXxEv3NoxbU12XwcZag8KFwwhJrW0qH9oF3BA.jpg" />
+    </item>
     <item>
       <title>Drapsgåte: Juleklassikerens mørke historie</title>
       <description>Den ikoniske sangen kjent fra «Hjemme Alene» var egentlig ikke en julelåt.</description>
