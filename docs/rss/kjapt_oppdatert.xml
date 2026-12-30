@@ -1,17 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 458 siste fra Kjapt oppdatert</title>
+    <title>De 459 siste fra Kjapt oppdatert</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 458 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 459 episodene fra podkasten Kjapt oppdatert. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/kjapt_oppdatert for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:25:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:49:03 +0000</lastBuildDate>
     <pubDate>Fri, 07 Aug 2026 05:59:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg" />
+    <item>
+      <title>Bør honnørbilletten fjernes?</title>
+      <description>Eller bør vi kanskje alle få den?</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/7c4768b9-64d3-4d17-8032-8becd2138f34_56efdb37-a543-4e8f-822c-31eca3aeefde_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/7c4768b9-64d3-4d17-8032-8becd2138f34_56efdb37-a543-4e8f-822c-31eca3aeefde_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>05:58</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/7arwCwQOHkFkv0tWlU78uAVO036PmE88sZlW5kF2WUrw.jpg" />
+    </item>
     <item>
       <title>Flere fordømmer USA etter angrep</title>
       <description>Og har du huska å hente pakkene dine på posten?</description>
