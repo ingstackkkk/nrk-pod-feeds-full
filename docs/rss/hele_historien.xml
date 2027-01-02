@@ -1,17 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
-    <title>De 255 siste fra Hele historien</title>
+    <title>De 256 siste fra Hele historien</title>
     <link>https://sindrel.github.io/nrk-pod-feeds</link>
-    <description>Uoffisiell feed med de siste 255 episodene fra podkasten Hele historien. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/hele_historien for mer informasjon.</description>
+    <description>Uoffisiell feed med de siste 256 episodene fra podkasten Hele historien. Opphavsrett på innhold eies av NRK og ev. andre rettighetshavere. Se https://radio.nrk.no/podkast/hele_historien for mer informasjon.</description>
     <itunes:explicit>no</itunes:explicit>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:43:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:24:06 +0000</lastBuildDate>
     <pubDate>Sat, 25 Jul 2026 06:01:00 +0200</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg" />
+    <item>
+      <title>Infernoet i Lærdal</title>
+      <description>Brannvesenet har ikkje kontroll på brannen i stormen. 13 år gamle Marit må flykte heimanfrå. 
+</description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/b99d0206-dafd-48b9-9676-2ad77d839eb9_437a2456-207f-40f3-96f2-fe5773f2890f_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/b99d0206-dafd-48b9-9676-2ad77d839eb9_437a2456-207f-40f3-96f2-fe5773f2890f_ID192MP3.mp3" length="1" type="audio/mpeg" />
+      <itunes:duration>47:22</itunes:duration>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/vWqoesQb901plb7LFIorJgA14dLRaQWLtJlKgsSlyCYg.jpg" />
+    </item>
     <item>
       <title>Kommer 2.  januar: Infernoet i Lærdal</title>
       <description>Ein stormfull vinterkveld i 2014 begynner det å brenne i Lærdal. Flammane spreier seg lynraskt, og bygda slår katastrofealarm.</description>
